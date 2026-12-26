@@ -1,0 +1,17 @@
+# PAWANG HUJAN verification — 26 Dec 2026
+
+The final offline build embeds all original HTML/CSS/JS/SVG and procedural Web Audio. No external requests, fees, login or network dependency. Approved MIT source release includes no personal case data, credentials, proprietary or external assets. The copyright attribution is the owner's approved name.
+
+## Actual tests
+- Node engine: 100 deterministic seeds; 100 initial generated request groups and 100 additional mid-day generated groups replayed with their legal weather witness, all completed without failure. 8 complete five-day winning simulations and 8 deliberate no-action losing runs; all four Kliwon bosses observed. Cloud bounds 0–3 and deterministic board/state confirmed. This is empirical coverage, not exhaustive mathematical proof.
+- Chromium 1440×960 desktop and 360×780 touch viewport: initial language picker, interactive five-step 4×4 tutorial, 36-cell main board, request target highlighting, real squeeze, undo exact state restoration, hold and end turn, reload/resume, language toggle with identical serialized engine state, reduced motion, independent volume sliders, village and almanac controls, daily seed reproduction and completed five-day run result. Both Indonesian/English mobile layout screenshots inspected at exact 360px width, no horizontal overflow. No uncaught page errors or HTTP calls.
+- Chromium real pointer test: swipe, consecutive pointer double-activation, long press then direction split, Web Audio context running, genuine loss endpoint after no-action run. No fake screen captures; PNG screenshots are captured from actual browser gameplay. Win and loss examples are automated QA runs, not human player achievements.
+- Final source ZIP tested for integrity; app runs directly as file:// without dependencies.
+- Exact timing/performance: turn-based controls need no reflexes; actual 8–12 minute playtime and 60fps on mid-range physical phones have not been validated. Audio generation executed successfully in browser but a human listening test on physical devices has not been done.
+
+## Rule decisions
+- During each day, request groups are generated from compatible legal traces and new groups issued after completion/failure of previous groups while time remains. This guarantees a concrete witnessed route in the sampled tests; bad decisions can later invalidate a route, and exhaustive feasibility is not proven. There may be fewer simultaneous requests if the generator lacks enough certified compatible candidates. 
+- Incoming cloud arrives after wind with its previewed coordinate; rain/merge effects, terrain and rainbow update precede request scoring/deadlines; evaporation follows, and next wind/cloud announced. 
+- Kliwon final charm is a fifth keepsake collected in the almanac on victory; first four affect subsequent days. The normal run unlocks four additional villagers and three charms via village buildings; daily challenge starts level 1 with full pool regardless of profile. Mastery 1–10 rises after wins; higher brackets have more frequent wind changes. 
+- Dawn resets terrain/cloud state for a fresh day; restu, score, charms and wrath carry. Victory means surviving all five days; no paid unlocks, timers, login or ads. 
+- Art consists of original stylized paper-cut SVG terrain, portraits, scenery, icons and CSS effects; no use of stock files. Audio is original browser-synthesized wind, drops, thunder, pentatonic chimes and weather-adaptive ambience. No recognizable copyrighted melody used.

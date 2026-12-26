@@ -1,0 +1,14 @@
+{
+  "seeds": 100,
+  "certifiedInitial": 100,
+  "certifiedDynamic": 100,
+  "completeWins": 8,
+  "losses": 8,
+  "bosses": [
+    "wedding",
+    "vortex",
+    "rival",
+    "night"
+  ],
+  "other": []
+}
